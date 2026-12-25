@@ -1,0 +1,49 @@
+Read,Metric,Raw,Trimmed,Change (Trimmed - Raw),Unit
+R1,Deduplicated percentage,47.68922637333212,47.373013798061265,-0.31621257527085334,%
+R1,Final-base mean quality,30.61663514683756,32.31076228837692,1.6941271415393615,Phred
+R1,GC content,49,48,-1.0,%
+R1,Maximum adapter content: Illumina Small RNA 3' Adapter,0.0003661465965822344,0.0003537099504834366,-1.2436646098797782e-05,%
+R1,Maximum adapter content: Illumina Small RNA 5' Adapter,4.257518564909703e-06,4.716132673112488e-06,4.586141082027857e-07,%
+R1,Maximum adapter content: Illumina Universal Adapter,0.03952254483805677,0.022524249646785243,-0.016998295191271526,%
+R1,Maximum adapter content: Nextera Transposase Sequence,0.0001830732982911172,0.00018392917425138705,8.558759602698594e-07,%
+R1,Maximum adapter content: PolyA,0.21328890754628135,0.12153002285343571,-0.09175888469284564,%
+R1,Maximum adapter content: PolyG,0.04038682110673344,0.0016789432316280458,-0.03870787787510539,%
+R1,Maximum per-base N content,0.014586258603380642,0.0100076335323447,-0.004578625071035942,%
+R1,Mean per-base median quality,38.82539682539682,39.095238095238095,0.26984126984127244,Phred
+R1,Mean per-base quality,36.9395049383093,37.92954138797935,0.9900364496700504,Phred
+R1,Minimum per-base mean quality,30.61663514683756,32.31076228837692,1.6941271415393615,Phred
+R1,Position of maximum N content,25,25,0.0,base position
+R1,Position of maximum adapter: Illumina Small RNA 3' Adapter,51,51,0.0,base position
+R1,Position of maximum adapter: Illumina Small RNA 5' Adapter,38,38,0.0,base position
+R1,Position of maximum adapter: Illumina Universal Adapter,52,52,0.0,base position
+R1,Position of maximum adapter: Nextera Transposase Sequence,52,52,0.0,base position
+R1,Position of maximum adapter: PolyA,52,52,0.0,base position
+R1,Position of maximum adapter: PolyG,52,52,0.0,base position
+R1,Positions with mean Q30 or higher,63,63,0.0,positions
+R1,Read length,63,31-63,NA,bp
+R1,Total sequences,23487860,21203814,-2284046.0,reads
+R1,Weighted mean GC,49.59526024566805,48.978665864849845,-0.6165943808182064,%
+R2,Deduplicated percentage,41.727343600598275,47.41908428032398,5.691740679725704,%
+R2,Final-base mean quality,30.940912189725548,32.89966028000397,1.958748090278423,Phred
+R2,GC content,49,48,-1.0,%
+R2,Maximum adapter content: Illumina Small RNA 3' Adapter,0.00033291152390250067,0.00025938729702118686,-7.352422688131381e-05,%
+R2,Maximum adapter content: Illumina Small RNA 5' Adapter,0.0,0.0,0.0,%
+R2,Maximum adapter content: Illumina Universal Adapter,0.040561745671390814,0.021524429520085396,-0.019037316151305418,%
+R2,Maximum adapter content: Nextera Transposase Sequence,0.0002284210455973362,0.0002782518277136368,4.98307821163006e-05,%
+R2,Maximum adapter content: PolyA,0.25646823398334107,0.1284391572195455,-0.12802907676379557,%
+R2,Maximum adapter content: PolyG,0.08520348001892979,0.0023061888771520067,-0.08289729114177778,%
+R2,Maximum per-base N content,0.00022113101222720848,0.0,-0.00022113101222720848,%
+R2,Mean per-base median quality,38.92063492063492,39.111111111111114,0.1904761904761969,Phred
+R2,Mean per-base quality,36.589265069460865,37.94856251559641,1.3592974461355425,Phred
+R2,Minimum per-base mean quality,30.940912189725548,32.89966028000397,1.958748090278423,Phred
+R2,Position of maximum N content,12,1,-11.0,base position
+R2,Position of maximum adapter: Illumina Small RNA 3' Adapter,52,51,-1.0,base position
+R2,Position of maximum adapter: Illumina Small RNA 5' Adapter,1,1,0.0,base position
+R2,Position of maximum adapter: Illumina Universal Adapter,52,52,0.0,base position
+R2,Position of maximum adapter: Nextera Transposase Sequence,52,52,0.0,base position
+R2,Position of maximum adapter: PolyA,52,52,0.0,base position
+R2,Position of maximum adapter: PolyG,52,52,0.0,base position
+R2,Positions with mean Q30 or higher,63,63,0.0,positions
+R2,Read length,63,31-63,NA,bp
+R2,Total sequences,41152075,21203814,-19948261.0,reads
+R2,Weighted mean GC,49.55514931748119,48.881653614846385,-0.6734957026348027,%

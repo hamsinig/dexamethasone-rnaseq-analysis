@@ -1,5 +1,4 @@
-cat > .gitignore <<'EOF'
-# Large sequencing data
+# Sequencing data
 *.fastq
 *.fastq.gz
 *.fq
@@ -19,17 +18,28 @@ cat > .gitignore <<'EOF'
 *.fai
 *.gtf
 *.gff
+*.ht2
+*.ht2l
 
 # Large intermediate files
 *.bed
 *.bigWig
 
-# Python and R temporary files
+# Logs and temporary outputs
+logs/
+*.log
+*.tmp
+Rplots.pdf
+
+# R temporary files
+.Rhistory
+.RData
+.Rproj.user/
+
+# Python temporary files
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
-.Rhistory
-.RData
 
 # Virtual environments
 .venv/
@@ -40,7 +50,11 @@ conda_env/
 .DS_Store
 ._*
 
-# Temporary and log files
-*.tmp
-*.log
-EOF
+# Large serialized analysis objects (portable CSV outputs are retained)
+results/tables/differential_expression/dds_object.rds
+results/tables/enrichment/*.rds
+
+# FastQC ZIP archives (HTML reports can be retained selectively)
+reports/qc/raw_fastqc/*.zip
+reports/qc/trimmed_fastqc/*.zip
+config/local_paths.sh

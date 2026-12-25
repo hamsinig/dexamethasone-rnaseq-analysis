@@ -1,0 +1,155 @@
+# Quality Control Report: SRR1039520
+
+## 1. Overview
+
+This report compares raw and trimmed paired-end RNA-seq reads using FastQC and fastp.
+
+FastQC was used to assess sequencing quality before and after trimming. fastp statistics were used to evaluate read filtering and adapter removal.
+
+## 2. Fastp filtering summary
+
+| Metric | Value |
+|---|---:|
+| Fastp version | 1.4.0 |
+| Sequencing layout | paired end (63 cycles + 63 cycles) |
+| Total reads before filtering | 42,551,776 |
+| Total reads after filtering | 38,668,770 |
+| Total bases before filtering | 2,680,761,888 |
+| Total bases after filtering | 2,434,204,686 |
+| Q20 rate before (%) | 96.544 |
+| Q20 rate after (%) | 99.037 |
+| Q30 rate before (%) | 92.456 |
+| Q30 rate after (%) | 95.773 |
+| Mean read 1 length before (bp) | 63 |
+| Mean read 1 length after (bp) | 62 |
+| Mean read 2 length before (bp) | 63 |
+| Mean read 2 length after (bp) | 62 |
+| GC content before (%) | 49.722 |
+| GC content after (%) | 49.077 |
+| Reads passed filtering | 38,668,770 |
+| Reads failed filtering | 3,883,006 |
+| Reads with adapter trimmed | 146,234 |
+| Bases trimmed due to adapters | 2,032,120 |
+| Duplication rate (%) | 8.867 |
+| Insert size peak (bp) | 95 |
+| Read retention (%) | 90.875 |
+
+## 3. FastQC numerical comparison
+
+| Read | Metric | Raw | Trimmed | Change | Unit |
+|---|---|---:|---:|---:|---|
+| R1 | Deduplicated percentage | 50.1093 | 49.9295 | -0.1799 | % |
+| R1 | Final-base mean quality | 30.8186 | 32.3774 | 1.5588 | Phred |
+| R1 | GC content | 49 | 49 | 0.0000 | % |
+| R1 | Maximum adapter content: Illumina Small RNA 3' Adapter | 0.0003 | 0.0002 | -0.0000 | % |
+| R1 | Maximum adapter content: Illumina Small RNA 5' Adapter | 0.0000 | 0.0000 | 0.0000 | % |
+| R1 | Maximum adapter content: Illumina Universal Adapter | 0.0340 | 0.0205 | -0.0134 | % |
+| R1 | Maximum adapter content: Nextera Transposase Sequence | 0.0002 | 0.0002 | 0.0000 | % |
+| R1 | Maximum adapter content: PolyA | 0.2265 | 0.1304 | -0.0962 | % |
+| R1 | Maximum adapter content: PolyG | 0.0438 | 0.0017 | -0.0421 | % |
+| R1 | Maximum per-base N content | 0.0140 | 0.0095 | -0.0045 | % |
+| R1 | Mean per-base median quality | 38.8254 | 39.1111 | 0.2857 | Phred |
+| R1 | Mean per-base quality | 37.0407 | 37.9500 | 0.9093 | Phred |
+| R1 | Minimum per-base mean quality | 30.8186 | 32.3774 | 1.5588 | Phred |
+| R1 | Position of maximum N content | 25 | 25 | 0.0000 | base position |
+| R1 | Position of maximum adapter: Illumina Small RNA 3' Adapter | 52 | 51 | -1.0000 | base position |
+| R1 | Position of maximum adapter: Illumina Small RNA 5' Adapter | 1 | 1 | 0.0000 | base position |
+| R1 | Position of maximum adapter: Illumina Universal Adapter | 52 | 52 | 0.0000 | base position |
+| R1 | Position of maximum adapter: Nextera Transposase Sequence | 52 | 52 | 0.0000 | base position |
+| R1 | Position of maximum adapter: PolyA | 52 | 52 | 0.0000 | base position |
+| R1 | Position of maximum adapter: PolyG | 52 | 52 | 0.0000 | base position |
+| R1 | Positions with mean Q30 or higher | 63.0000 | 63.0000 | 0.0000 | positions |
+| R1 | Read length | 63 | 31-63 | NA | bp |
+| R1 | Total sequences | 21275888 | 19334385 | -1,941,503.0000 | reads |
+| R1 | Weighted mean GC | 49.7331 | 49.1197 | -0.6134 | % |
+| R2 | Deduplicated percentage | 44.9824 | 49.6237 | 4.6414 | % |
+| R2 | Final-base mean quality | 31.0677 | 32.9229 | 1.8552 | Phred |
+| R2 | GC content | 49 | 49 | 0.0000 | % |
+| R2 | Maximum adapter content: Illumina Small RNA 3' Adapter | 0.0003 | 0.0002 | -0.0000 | % |
+| R2 | Maximum adapter content: Illumina Small RNA 5' Adapter | 0.0000 | 0.0000 | 0.0000 | % |
+| R2 | Maximum adapter content: Illumina Universal Adapter | 0.0331 | 0.0192 | -0.0140 | % |
+| R2 | Maximum adapter content: Nextera Transposase Sequence | 0.0002 | 0.0002 | 0.0000 | % |
+| R2 | Maximum adapter content: PolyA | 0.2674 | 0.1385 | -0.1289 | % |
+| R2 | Maximum adapter content: PolyG | 0.0816 | 0.0028 | -0.0788 | % |
+| R2 | Maximum per-base N content | 0.0002 | 0.0000 | -0.0002 | % |
+| R2 | Mean per-base median quality | 38.9206 | 39.1111 | 0.1905 | Phred |
+| R2 | Mean per-base quality | 36.7196 | 37.9648 | 1.2452 | Phred |
+| R2 | Minimum per-base mean quality | 31.0677 | 32.9229 | 1.8552 | Phred |
+| R2 | Position of maximum N content | 12 | 1 | -11.0000 | base position |
+| R2 | Position of maximum adapter: Illumina Small RNA 3' Adapter | 52 | 52 | 0.0000 | base position |
+| R2 | Position of maximum adapter: Illumina Small RNA 5' Adapter | 1 | 1 | 0.0000 | base position |
+| R2 | Position of maximum adapter: Illumina Universal Adapter | 52 | 52 | 0.0000 | base position |
+| R2 | Position of maximum adapter: Nextera Transposase Sequence | 52 | 51 | -1.0000 | base position |
+| R2 | Position of maximum adapter: PolyA | 52 | 52 | 0.0000 | base position |
+| R2 | Position of maximum adapter: PolyG | 52 | 52 | 0.0000 | base position |
+| R2 | Positions with mean Q30 or higher | 63.0000 | 63.0000 | 0.0000 | positions |
+| R2 | Read length | 63 | 31-63 | NA | bp |
+| R2 | Total sequences | 34575286 | 19334385 | -15,240,901.0000 | reads |
+| R2 | Weighted mean GC | 49.6978 | 49.0319 | -0.6659 | % |
+
+## 4. FastQC module status
+
+| Read | Module | Raw status | Trimmed status |
+|---|---|---|---|
+| R1 | Adapter Content | PASS | PASS |
+| R1 | Basic Statistics | PASS | PASS |
+| R1 | Overrepresented sequences | PASS | PASS |
+| R1 | Per base N content | PASS | PASS |
+| R1 | Per base sequence content | PASS | PASS |
+| R1 | Per base sequence quality | PASS | PASS |
+| R1 | Per sequence GC content | PASS | PASS |
+| R1 | Per sequence quality scores | PASS | PASS |
+| R1 | Sequence Duplication Levels | WARN | FAIL |
+| R1 | Sequence Length Distribution | PASS | WARN |
+| R2 | Adapter Content | PASS | PASS |
+| R2 | Basic Statistics | PASS | PASS |
+| R2 | Overrepresented sequences | PASS | PASS |
+| R2 | Per base N content | PASS | PASS |
+| R2 | Per base sequence content | PASS | PASS |
+| R2 | Per base sequence quality | PASS | PASS |
+| R2 | Per sequence GC content | PASS | PASS |
+| R2 | Per sequence quality scores | PASS | PASS |
+| R2 | Sequence Duplication Levels | FAIL | FAIL |
+| R2 | Sequence Length Distribution | PASS | WARN |
+
+## 5. Interpretation
+
+### Read quality
+
+Compare the per-base quality profiles and Q20/Q30 rates. Improved average quality after filtering does not necessarily mean that every retained base was individually improved; fastp also removes entire read pairs that fail filtering.
+
+### GC content
+
+Compare the weighted GC percentage before and after trimming. A substantial change may indicate that filtering altered the composition of retained reads.
+
+### Ambiguous bases
+
+Compare maximum per-base N content. Lower N content indicates fewer ambiguous base calls in the retained reads.
+
+### Adapter content
+
+Compare the maximum adapter percentage for each adapter type. A reduction is consistent with successful adapter trimming.
+
+### Sequence duplication
+
+High duplication is common in bulk RNA-seq because highly expressed transcripts generate many identical reads. FastQC duplication estimates should not automatically be interpreted as PCR duplication. Reads were not deduplicated in this workflow.
+
+## 6. Limitations
+
+- FastQC module statuses are heuristic quality flags, not statistical significance tests.
+- The FastQC deduplicated percentage is not a direct estimate of PCR duplication.
+- fastp and FastQC calculate duplication using different methods.
+- This report describes one sequencing sample and should not be generalized to all samples until their QC is complete.
+- Alignment-level quality metrics will provide additional evidence about mapping and usable reads.
+
+## 7. Overall assessment
+
+The sequencing data should be assessed using the combined FastQC and fastp results. Final suitability for downstream RNA-seq analysis should also consider alignment rate, mapping quality, gene assignment rate and sample-level consistency.
+
+## 8. Reproducibility
+
+Sample: SRR1039520
+
+Tools: FastQC and fastp.
+
+Numerical values in this report were extracted from the FastQC ZIP reports and fastp JSON report.

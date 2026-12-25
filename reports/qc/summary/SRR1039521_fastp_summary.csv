@@ -1,0 +1,24 @@
+Metric,Value
+Fastp version,1.4.0
+Sequencing layout,paired end (63 cycles + 63 cycles)
+Total reads before filtering,46975720
+Total reads after filtering,42407628
+Total bases before filtering,2959470360
+Total bases after filtering,2669411202
+Q20 rate before (%),96.2772
+Q20 rate after (%),99.0162
+Q30 rate before (%),92.0376
+Q30 rate after (%),95.6888
+Mean read 1 length before (bp),63
+Mean read 1 length after (bp),62
+Mean read 2 length before (bp),63
+Mean read 2 length after (bp),62
+GC content before (%),49.580999999999996
+GC content after (%),48.9304
+Reads passed filtering,42407628
+Reads failed filtering,4568092
+Reads with adapter trimmed,177712
+Bases trimmed due to adapters,2408216
+Duplication rate (%),9.80816
+Insert size peak (bp),95
+Read retention (%),90.27563175189225
